@@ -1,0 +1,12 @@
+{
+  "name": "js-variables-elearning",
+  "version": "1.0.0",
+  "description": "Interactive e-learning module on JavaScript Variables",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

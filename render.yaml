@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: js-variables-elearning
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
